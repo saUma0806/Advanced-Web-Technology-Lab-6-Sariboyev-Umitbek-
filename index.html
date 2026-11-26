@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Student Portal - Register</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>My Student Portal</h1>
+    <form id="regForm" novalidate>
+      <label for="fullName">Full name</label>
+      <input type="text" id="fullName" name="fullName" maxlength="25">
+      <p id="nameCounter" class="hint"></p>
+
+      <label for="email">Email</label>
+      <input type="text" id="email" name="email">
+
+      <label for="phone">Phone (9 digits)</label>
+      <input type="text" id="phone" name="phone">
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password">
+
+      <label for="confirm">Confirm password</label>
+      <input type="password" id="confirm" name="confirm">
+
+      <label for="city">City</label>
+      <select id="city" name="city">
+        <option value="">-- choose --</option>
+        <option value="Tashkent">Tashkent</option>
+        <option value="Samarkand">Samarkand</option>
+        <option value="Bukhara">Bukhara</option>
+        <option value="Namangan">Namangan</option>
+      </select>
+      <p id="cityLine" class="hint"></p>
+
+      <ul id="errors" class="errors"></ul>
+      <button type="submit">Register</button>
+    </form>
+  </main>
+</body>
+</html>
